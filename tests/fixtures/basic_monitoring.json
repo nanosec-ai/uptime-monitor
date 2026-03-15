@@ -1,0 +1,10 @@
+{
+  "endpoints": [
+    {
+      "url": "https://example.com/",
+      "method": "GET",
+      "expected_status": 200
+    }
+  ],
+  "context": "Customer-facing web application"
+}

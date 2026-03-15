@@ -1,0 +1,19 @@
+{
+  "endpoints": [
+    {
+      "url": "https://api.example.com/health",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_ms": 500,
+      "check_interval_s": 1
+    },
+    {
+      "url": "https://api.example.com/api/v1/data",
+      "method": "POST",
+      "expected_status": 200,
+      "timeout_ms": 200,
+      "check_interval_s": 2
+    }
+  ],
+  "context": "Internal batch processing API"
+}

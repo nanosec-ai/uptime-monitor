@@ -1,0 +1,33 @@
+{
+  "endpoints": [
+    {
+      "url": "https://api.example.com/health",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_ms": 5000,
+      "check_interval_s": 30
+    },
+    {
+      "url": "https://api.example.com/health/deep",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_ms": 10000,
+      "check_interval_s": 60
+    },
+    {
+      "url": "https://api.example.com/api/v1/status",
+      "method": "GET",
+      "expected_status": 200,
+      "timeout_ms": 5000,
+      "check_interval_s": 30
+    },
+    {
+      "url": "https://cdn.example.com/assets/main.js",
+      "method": "HEAD",
+      "expected_status": 200,
+      "timeout_ms": 3000,
+      "check_interval_s": 60
+    }
+  ],
+  "context": "E-commerce platform serving 50k daily users"
+}
